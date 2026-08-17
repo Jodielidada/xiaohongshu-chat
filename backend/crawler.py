@@ -409,6 +409,7 @@ class XiaohongshuCrawler:
                     return {
                         "success": True,
                         "url": url,
+                        "final_url": page.url,
                         "title": title,
                         "content": content,
                         "type": "video" if (video_url or has_video_element) else "image",

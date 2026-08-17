@@ -26,7 +26,7 @@ export default function Home() {
   const [error, setError] = useState('');
 
   const extractUrl = (text: string): string => {
-    const match = text.match(/https?:\/\/[^\s　\u300】）)]+/);
+    const match = text.match(/https?:\/\/[^\s　【】（）)]+/);
     return match ? match[0] : text;
   };
 
